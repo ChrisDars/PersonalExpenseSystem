@@ -14,8 +14,8 @@
 3. Selezionare Console Application, spuntare C++, rinominare con "PersonalExpenseSystem" e premere Ok.
 4. Selezionare la cartella `PersonalExpenseSystem` e premere su salva.
 5. Eliminare il file main.cpp presente di default.
-6. Aprire il file `main.cpp` contenuto nella cartella `PersonalExpenseSystem\\\\\\\\src` andando su Progetto, Aggiungi al progetto.
-7. Aprire il file `sqlite3.c` contenuto nella cartella `PersonalExpenseSystem\\\\\\\\\\\\\\\\src` andando su Progetto, Aggiungi al progetto.
+6. Aprire il file `main.cpp` contenuto nella cartella `PersonalExpenseSystem\src` andando su Progetto, Aggiungi al progetto.
+7. Aprire il file `sqlite3.c` contenuto nella cartella `PersonalExpenseSystem\src` andando su Progetto, Aggiungi al progetto.
 8. Selezionare **Esegui → Compila**.
 
 ## Istruzioni di avvio del programma
